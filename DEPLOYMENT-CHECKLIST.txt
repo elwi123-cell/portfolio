@@ -1,0 +1,14 @@
+ELIZAH WIRENU WEBSITE — DEPLOYMENT CHECKLIST
+
+[ ] Review all 15 HTML pages and personal information.
+[ ] Confirm portfolio and LinkedIn links.
+[ ] Confirm referee consent and current contact details.
+[ ] Confirm portrait usage permission.
+[ ] Select a domain and hosting provider.
+[ ] Upload all HTML files and the complete assets folder.
+[ ] Set index.html as the default page.
+[ ] Test navigation and page links on desktop and mobile.
+[ ] Test the contact mailto form on a device with an email app.
+[ ] Enable HTTPS.
+[ ] Check spelling, accessibility and mobile layout before public launch.
+[ ] Set a maintenance schedule for updates and backups.
