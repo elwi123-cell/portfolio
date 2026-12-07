@@ -1,0 +1,16 @@
+ELIZAH WIRENU WEBSITE — UPDATED TEST CHECKLIST
+
+[ ] Keep the existing assets/css/style.css file in the assets folder.
+[ ] Keep the existing assets/js/main.js file in the assets folder.
+[ ] Keep all existing images in assets/images/.
+[ ] Open index.html and confirm the homepage loads.
+[ ] Confirm the navigation menu appears on every page.
+[ ] Test all 17 navigation links.
+[ ] Test the Blog page and its links.
+[ ] Test the Books page and its links.
+[ ] Test the mobile navigation toggle.
+[ ] Test all pages on desktop and mobile.
+[ ] Verify personal contact details and external links before launch.
+[ ] Obtain consent before publishing referee contact information.
+[ ] Enable HTTPS on the hosting platform.
+[ ] Use the hosting platform's own controls for deployment, stop, start or restart.
